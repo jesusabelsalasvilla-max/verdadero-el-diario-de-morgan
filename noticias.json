@@ -1,0 +1,82 @@
+[
+  {
+    "id": 2,
+    "categoria": "MANGA • VOLUMEN 116",
+    "fecha": "9 de diciembre, 2026",
+    "titulo": "¡REVELACIÓN GENEALÓGICA EN EL EAST BLUE: EL ORIGEN DEL NOMBRE DE VILLA FOOSHA!",
+    "resumen": "¡Nuestros reporteros infiltrados en el volumen 116 han descubierto un secreto de sangre del Héroe de la Marina! La abuela de Monkey D. Luffy se llamaba Foosha, una mujer de carácter indomable nacida en la nobleza del Reino de Goa que huyó hacia la Terminal Gris, donde conoció a un joven Garp. Tras fallecer en un misterioso incidente cuando Dragon tenía apenas siete años, Garp y Woop Slap fundaron la famosa aldea bautizándola en su honor.",
+    "imagen": "assets/img/noticia-2.jpg",
+    "alt": "Revelación del origen de Villa Foosha y la familia de Monkey D. Garp",
+    "tags": ["VillaFoosha", "Garp", "Luffy", "Dragon", "Volumen116"]
+  },
+  {
+    "id": 3,
+    "categoria": "MANGA • CAPÍTULO 1201",
+    "fecha": "6 de diciembre, 2026",
+    "titulo": "¡CAOS EN ELBAF! \"SOMBRERO DE PAJA\" DESATA SU FORMA BLANCA CONTRA LA MARINA",
+    "resumen": "¡Reportes de última hora desde la tierra de los gigantes! En las crónicas del capítulo 1201, el Emperador Luffy ha vuelto a desatar el poder de Nika para destrozar los buques de guerra de la Marina que asedian la isla, mientras una oscura amenaza de llamas negras perfora el barco de Dorry y Brogy y los pequeños gigantes traman un desesperado plan de escape.",
+    "imagen": "assets/img/noticia-3.jpg",
+    "alt": "Luffy Gear 5 en Elbaf enfrentando a la Marina",
+    "tags": ["Elbaf", "Luffy", "Nika", "Gear5", "Capitulo1201", "Marina"]
+  },
+  {
+    "id": 4,
+    "categoria": "EDITORIAL • SHONEN JUMP",
+    "fecha": "7 de diciembre, 2026",
+    "titulo": "¡EL CRONISTA ODA TOMA UNA SEMANA DE DESCANSO TRAS SACUDIR ELBAF!",
+    "resumen": "Tras publicar el explosivo capítulo 1201 el pasado 6 de diciembre, el gran escriba del mundo se tomará una breve pausa editorial durante la semana del 13 de diciembre. La crónica oficial regresará con el capítulo 1202 el próximo 20 de diciembre, fecha en la que también revelará una ilustración especial del ranking mundial de popularidad.",
+    "imagen": "assets/img/noticia-4.jpg",
+    "alt": "Aviso editorial de descanso de Eiichiro Oda antes del capítulo 1202",
+    "tags": ["EiichiroOda", "Descanso", "Capitulo1202", "Elbaf", "Popularidad"]
+  },
+  {
+    "id": 5,
+    "categoria": "ANIME • WIT STUDIO",
+    "fecha": "8 de diciembre, 2026",
+    "titulo": "¡NUEVA BITÁCORA DEL EAST BLUE ZARPARÁ EN FEBRERO DE 2027!",
+    "resumen": "¡Los astilleros de Wit Studio ya tienen fecha de botadura para The One Piece, la nueva versión animada de los primeros viajes de la tripulación! Se ha confirmado que los siete episodios de su primera temporada —que cubrirán desde el inicio de Luffy hasta el restaurante Baratie— llegarán simultáneamente a las pantallas de Netflix el 4 de febrero de 2027, conservando las voces originales en japonés.",
+    "imagen": "assets/img/noticia-5.jpg",
+    "alt": "Remake The One Piece por Wit Studio en Netflix",
+    "tags": ["TheOnePiece", "WitStudio", "Netflix", "EastBlue", "Baratie", "2027"]
+  },
+  {
+    "id": 6,
+    "categoria": "LIVE-ACTION • TEMPORADA 3",
+    "fecha": "8 de diciembre, 2026",
+    "titulo": "¡LA BATALLA POR ARABASTA CONCLUYE SU RODAJE CON EL SELLO DE APROBACIÓN DE ODA!",
+    "resumen": "¡Excelentes noticias desde los mares del sur! La tercera temporada de la adaptación live-action de Netflix, titulada One Piece: The Battle of Alabasta, ya ha terminado su filmación y se encuentra en fase de edición para estrenarse en 2027. Eiichiro Oda confesó haber llorado al ver los primeros cortes y aseguró que \"una verdadera obra maestra está por nacer\".",
+    "imagen": "assets/img/noticia-6.jpg",
+    "alt": "One Piece Live Action Temporada 3 The Battle of Alabasta",
+    "tags": ["LiveAction", "Arabasta", "Alabasta", "Netflix", "EiichiroOda", "Temporada3"]
+  },
+  {
+    "id": 7,
+    "categoria": "PREMIOS • LIVE-ACTION",
+    "fecha": "5 de diciembre, 2026",
+    "titulo": "¡LA SEGUNDA TRAVESÍA LIVE-ACTION ARRASTRA NOMINACIONES A LOS PREMIOS EMMY!",
+    "resumen": "El impacto de la tripulación de carne y hueso sigue cosechando gloria internacional: la segunda temporada (Into the Grand Line), estrenada este año, acaba de recibir múltiples nominaciones en los premios Children's & Family Emmys, consolidando el dominio de los Piratas del Sombrero de Paja en todos los mares del entretenimiento.",
+    "imagen": "assets/img/noticia-7.jpg",
+    "alt": "Nominaciones a los Emmy para One Piece Into the Grand Line",
+    "tags": ["Emmy", "IntoTheGrandLine", "LiveAction", "Temporada2", "SombreroDePaja"]
+  },
+  {
+    "id": 8,
+    "categoria": "ANIME • SPIN-OFF",
+    "fecha": "7 de diciembre, 2026",
+    "titulo": "¡EL MÉDICO DE LOS SOMBRERO DE PAJA TENDRÁ SEGUNDA TEMPORADA EN SOLITARIO!",
+    "resumen": "¡Atención, amantes de las criaturas adorables! Durante el evento especial celebrado este fin de semana, se confirmó oficialmente la segunda temporada del mini-anime CHOPPER's, protagonizado por el querido reno Tony Tony Chopper y con el regreso de su voz original, Ikue Otani.",
+    "imagen": "assets/img/noticia-8.jpg",
+    "alt": "Segunda temporada del mini-anime CHOPPER's con Tony Tony Chopper",
+    "tags": ["Chopper", "TonyTonyChopper", "IkueOtani", "SpinOff", "Anime"]
+  },
+  {
+    "id": 9,
+    "categoria": "STREAMING • NETFLIX",
+    "fecha": "9 de diciembre, 2026",
+    "titulo": "¡EL PAÍS DE WANO ABRE SUS FRONTERAS EN NETFLIX ESTE 15 DE DICIEMBRE!",
+    "resumen": "¡La gran saga de los samuráis finalmente rompe el aislamiento! A partir del próximo 15 de diciembre, la primera parte del arco del País de Wano desembarcará en el catálogo de Netflix, elevando la cifra disponible en la plataforma a los 1,000 episodios de esta legendaria travesía pirata.",
+    "imagen": "assets/img/noticia-9.jpg",
+    "alt": "Llegada del arco del País de Wano a Netflix",
+    "tags": ["Wano", "Netflix", "1000Episodios", "Samurais", "Anime"]
+  }
+]

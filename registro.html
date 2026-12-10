@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro | El Diario de Morgan</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="official-red-header">
+    <div class="container official-top-row" style="border-bottom: none;">
+      <a href="index.html" class="brand-logo-btn" style="text-decoration: none;">
+        <div class="brand-text">
+          <span class="brand-tag">EDICIÓN MUNDIAL • NEWS COO</span>
+          <h1>EL DIARIO DE MORGAN</h1>
+        </div>
+      </a>
+      <a href="index.html" class="btn-official-register">← Volver al inicio</a>
+    </div>
+  </header>
+
+  <main class="container" style="margin-top: 32px;">
+    <section class="panel-card" style="max-width: 640px; margin: 0 auto 56px;">
+      <h2 style="margin-bottom: 8px; color: var(--op-red);">Registro de lectores</h2>
+      <p style="color: var(--ink-muted); margin-bottom: 24px;">
+        Suscríbete para recibir alertas de nuevas crónicas, estrenos y ediciones especiales de One Piece.
+      </p>
+
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="readerName">Nombre o apodo</label>
+          <input type="text" id="readerName" placeholder="Tu nombre o apodo" required>
+        </div>
+
+        <div class="form-group">
+          <label for="readerEmail">Correo electrónico</label>
+          <input type="email" id="readerEmail" placeholder="correo@ejemplo.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="favoriteArc">Saga favorita</label>
+          <select id="favoriteArc">
+            <option value="Elbaf">Elbaf</option>
+            <option value="País de Wano">País de Wano</option>
+            <option value="Arabasta">Arabasta</option>
+            <option value="East Blue">East Blue</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-red-submit" style="width: 100%;">
+          Completar registro
+        </button>
+      </form>
+
+      <div id="registerMessage" class="result-box hidden"></div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById('registerForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('readerName').value.trim();
+      const arc = document.getElementById('favoriteArc').value;
+      const box = document.getElementById('registerMessage');
+
+      box.innerHTML = `
+        <strong>¡Registro completado, ${name}!</strong>
+        <p style="margin-top: 6px;">Quedaste anotado en el boletín de los News Coo para recibir novedades de <em>${arc}</em>.</p>
+      `;
+      box.classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Diario de Morgan | Edición Mundial de One Piece</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- CAPA DE ANIMACIÓN TIPO DISCORD AL HACER CLIC EN EL LOGO -->
+  <div id="newsCooOverlay" class="newscoo-overlay hidden" aria-hidden="true"></div>
+
+  <!-- BARRA SUPERIOR ROJA ESTILO PÁGINA OFICIAL DE ONE PIECE -->
+  <header class="official-red-header">
+    <div class="container official-top-row">
+      <!-- LOGO CLICKEABLE: GAVIOTA MENSAJERA CLÁSICA (NEWS COO) -->
+      <button type="button" id="morganLogoBtn" class="brand-logo-btn" title="¡Haz clic para llamar a los News Coo!">
+        <svg class="newscoo-logo-svg" viewBox="0 0 130 130" width="76" height="76" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="skyDisc" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="100%" stop-color="#0369a1"/>
+            </linearGradient>
+          </defs>
+          <circle cx="65" cy="65" r="60" fill="url(#skyDisc)" stroke="#ffffff" stroke-width="3.5"/>
+          <path d="M55 48 C35 20, 14 14, 6 22 C18 35, 32 48, 48 58 Z" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+          <path d="M6 22 C12 24, 18 28, 22 33 L13 29 Z" fill="#0f172a"/>
+          <path d="M42 64 C52 46, 82 48, 96 68 C84 86, 56 88, 42 64 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+          <polygon points="92,66 116,58 112,73 90,74" fill="#f1f5f9" stroke="#0f172a" stroke-width="2"/>
+          <polygon points="108,61 116,58 112,73 105,71" fill="#0f172a"/>
+          <path d="M54 54 L72 78" stroke="#451a03" stroke-width="4.5"/>
+          <rect x="57" y="72" width="24" height="19" rx="4" transform="rotate(-14 57 72)" fill="#9a3412" stroke="#270c02" stroke-width="2"/>
+          <rect x="61" y="76" width="16" height="5" rx="1.5" transform="rotate(-14 61 76)" fill="#b45309"/>
+          <ellipse cx="83" cy="54" rx="11" ry="7" transform="rotate(-22 83 54)" fill="#e7e5e4" stroke="#1c1917" stroke-width="2"/>
+          <circle cx="44" cy="56" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+          <path d="M33 56 C20 57, 13 65, 14 75 C21 75, 30 69, 38 63 Z" fill="#facc15" stroke="#0f172a" stroke-width="2"/>
+          <path d="M21 63 C16 66, 13 71, 14 76 C19 76, 23 72, 26 67 Z" fill="#1e293b"/>
+          <circle cx="39" cy="53" r="3.4" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+          <circle cx="38" cy="53" r="1.7" fill="#0f172a"/>
+          <path d="M31 44 C33 30, 56 28, 60 42 C52 46, 38 46, 31 44 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+          <path d="M28 44 Q44 41 60 44 L58 49 Q44 46 28 49 Z" fill="#0f172a"/>
+          <path d="M22 48 Q34 45 45 49 Q33 52 22 48 Z" fill="#020617"/>
+          <circle cx="43" cy="45.5" r="4.5" fill="#fbbf24" stroke="#0f172a" stroke-width="1.2"/>
+          <text x="43" y="48" text-anchor="middle" font-size="6.5" font-weight="900" fill="#0f172a" font-family="Arial, sans-serif">N</text>
+          <path d="M56 64 C70 84, 84 102, 102 114 C86 112, 66 98, 48 74 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+          <polygon points="88,103 102,114 93,109 83,99" fill="#0f172a"/>
+        </svg>
+
+        <div class="brand-text">
+          <span class="brand-tag">WORLD ECONOMIC NEWS • ¡CLIC PARA LLAMAR A LOS NEWS COO!</span>
+          <h1>EL DIARIO DE MORGAN</h1>
+        </div>
+      </button>
+
+      <div class="official-right-actions">
+        <a href="registro.html" class="btn-official-register">Registro de Lectores</a>
+      </div>
+    </div>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="official-icon-nav" aria-label="Secciones principales">
+      <div class="container official-nav-list">
+        <a href="test.html" class="official-nav-item">
+          <span class="circle-icon">👒</span>
+          <span>Test Sombrero de Paja</span>
+        </a>
+        <a href="https://unmillondepiratas.com/?mar=10" target="_blank" rel="noopener noreferrer" class="official-nav-item">
+          <span class="circle-icon">⚔️</span>
+          <span>Un Millón de Piratas</span>
+        </a>
+        <a href="https://onepiece.fandom.com/wiki/One_Piece_Wiki" target="_blank" rel="noopener noreferrer" class="official-nav-item">
+          <span class="circle-icon">🧭</span>
+          <span>One Piece Wiki</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BANNER HERO ESTILO NETFLIX + BUSCADOR EN VIVO + MÚSICA EN LA FRANJA INFERIOR -->
+  <section class="hero-netflix">
+    <div class="netflix-mosaic" aria-hidden="true">
+      <div class="mosaic-track">
+        <img src="assets/img/noticia-2.jpg" alt="">
+        <img src="assets/img/noticia-3.jpg" alt="">
+        <img src="assets/img/noticia-4.jpg" alt="">
+        <img src="assets/img/noticia-5.jpg" alt="">
+        <img src="assets/img/noticia-6.jpg" alt="">
+        <img src="assets/img/noticia-7.jpg" alt="">
+        <img src="assets/img/noticia-8.jpg" alt="">
+        <img src="assets/img/noticia-9.jpg" alt="">
+        <img src="assets/img/noticia-2.jpg" alt="">
+        <img src="assets/img/noticia-4.jpg" alt="">
+        <img src="assets/img/noticia-6.jpg" alt="">
+        <img src="assets/img/noticia-8.jpg" alt="">
+        <img src="assets/img/noticia-3.jpg" alt="">
+        <img src="assets/img/noticia-5.jpg" alt="">
+        <img src="assets/img/noticia-7.jpg" alt="">
+        <img src="assets/img/noticia-9.jpg" alt="">
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container">
+      <span class="hero-kicker">BOLETÍN EDITORIAL DE ONE PIECE</span>
+      <h2>Todas las primicias, crónicas y estrenos de los mares</h2>
+      <p class="hero-sub">Busca en tiempo real por palabra clave, personaje, saga o estreno:</p>
+
+      <div class="search-box-wrapper">
+        <label for="searchInput" class="sr-only">Buscar noticias de One Piece</label>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Buscar: God Valley, Xebec, Elbaf, Oda, Wit Studio, Wano..."
+          autocomplete="off"
+        >
+        <button type="button" id="clearSearchBtn" class="btn-clear">Limpiar</button>
+      </div>
+      <p id="searchCounter" class="search-counter">Mostrando las 9 noticias principales</p>
+    </div>
+
+    <!-- FRANJA INFERIOR DEL BANNER CON BOTÓN DE MÚSICA Y CONTROLES -->
+    <div class="banner-audio-dock">
+      <div class="container banner-audio-inner">
+        <audio id="bgMusic" preload="metadata"></audio>
+
+        <button type="button" id="playAudioBtn" class="banner-experience-btn">
+          🎵 Para mejorar la experiencia, picar aquí
+        </button>
+
+        <div class="audio-controls-group">
+          <button type="button" id="pauseAudioBtn" class="audio-btn" title="Pausar">⏸ Pausar</button>
+          <button type="button" id="stopAudioBtn" class="audio-btn" title="Detener y volver al inicio">⏹ Detener</button>
+          <button type="button" id="rewindAudioBtn" class="audio-btn" title="Regresar 10 segundos">⏪ -10s</button>
+        </div>
+
+        <div class="audio-timeline-group">
+          <span id="audioCurrentTime" class="audio-time">0:00</span>
+          <input type="range" id="audioSeekBar" class="audio-seek" min="0" max="100" value="0" step="0.1" aria-label="Progreso de la canción">
+          <span id="audioDuration" class="audio-time">0:00</span>
+        </div>
+
+        <div class="audio-volume-group">
+          <span class="audio-vol-label">🔊</span>
+          <input type="range" id="audioVolumeBar" class="audio-volume" min="0" max="1" step="0.02" value="0.75" aria-label="Volumen de la canción">
+        </div>
+
+        <span id="audioStatusMsg" class="audio-status-msg hidden"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL ESTILO REVISTA AMPLIA -->
+  <main id="ultimas-noticias" class="magazine-wrapper">
+    <section class="news-board container-wide" aria-label="Noticias de One Piece">
+      <div class="board-header">
+        <div class="board-title-group">
+          <span class="live-dot"></span>
+          <h3>EDICIÓN ESPECIAL • ÚLTIMA HORA</h3>
+        </div>
+        <span class="edition-badge">ARCHIVO CENTRAL DE NOTICIAS</span>
+      </div>
+
+      <div id="newsFeed" class="news-feed">
+        <!-- NOTICIA #1: ANIMACIÓN TIPOGRÁFICA DE IMPACTO GOD VALLEY CON AURA ROJA Y D FRACTURADA -->
+        <article
+          class="news-card news-card-featured"
+          data-search="1 god valley xebec rocks imu roger garp pelicula 2027 baad 2029 mary geoise archivos prohibidos"
+        >
+          <div class="godvalley-promo-stage" aria-label="Animación de impacto tipográfico GOD VALLEY ONE PIECE FILM">
+            <svg viewBox="0 0 1100 450" class="godvalley-promo-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="godValleyAuraBg" cx="55%" cy="48%" r="65%">
+                  <stop offset="0%" stop-color="#ff1e2d"/>
+                  <stop offset="45%" stop-color="#990b15"/>
+                  <stop offset="82%" stop-color="#360308"/>
+                  <stop offset="100%" stop-color="#120103"/>
+                </radialGradient>
+                <radialGradient id="impactCoreAura" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+                  <stop offset="30%" stop-color="#fde047" stop-opacity="0.75"/>
+                  <stop offset="65%" stop-color="#ff1e2d" stop-opacity="0.45"/>
+                  <stop offset="100%" stop-color="#ff1e2d" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="hakiElectricGlow" x="-35%" y="-35%" width="170%" height="170%">
+                  <feGaussianBlur stdDeviation="6" result="blur1"/>
+                  <feGaussianBlur stdDeviation="14" result="blur2"/>
+                  <feMerge>
+                    <feMergeNode in="blur2"/>
+                    <feMergeNode in="blur1"/>
+                    <feMergeNode in="SourceGraphic"/>
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Fondo rojo intenso/oscuro con aura y energía -->
+              <rect width="1100" height="450" fill="url(#godValleyAuraBg)"/>
+
+              <!-- Ondas expansivas de Haki alrededor del choque -->
+              <g class="haki-shockwaves" fill="none" stroke-linecap="round">
+                <ellipse cx="695" cy="196" rx="150" ry="95" stroke="#ff4d5a" stroke-width="3" opacity="0.45"/>
+                <ellipse cx="695" cy="196" rx="235" ry="145" stroke="#fbbf24" stroke-width="2" stroke-dasharray="18 14" opacity="0.4"/>
+                <ellipse cx="695" cy="196" rx="320" ry="190" stroke="#ff1e2d" stroke-width="2.5" opacity="0.3"/>
+              </g>
+
+              <!-- Resplandor central de energía en el impacto -->
+              <circle cx="695" cy="196" r="190" fill="url(#impactCoreAura)" class="aura-pulse"/>
+
+              <!-- Fragmentos y esquirlas proyectadas por toda la escena -->
+              <g class="shatter-debris">
+                <polygon points="110,85 170,62 145,105" fill="#09090b" stroke="#fbbf24" stroke-width="1.5"/>
+                <polygon points="205,340 285,368 230,382" fill="#09090b"/>
+                <polygon points="845,68 945,45 890,96" fill="#09090b" stroke="#ff4d5a" stroke-width="1.5"/>
+                <polygon points="925,335 1015,365 952,385" fill="#09090b"/>
+                <circle cx="170" cy="150" r="6" fill="#fde047"/>
+                <circle cx="325" cy="62" r="5" fill="#ff4d5a"/>
+                <circle cx="785" cy="372" r="7" fill="#fde047"/>
+                <circle cx="965" cy="155" r="5.5" fill="#ffffff"/>
+              </g>
+
+              <!-- Palabra "GOD" con la D fracturada en bloques separados -->
+              <g class="god-word-group" filter="url(#hakiElectricGlow)">
+                <!-- G -->
+                <path d="M272,88 C198,88 170,134 170,196 C170,258 204,300 273,300 C312,300 336,286 352,266 L352,192 L268,192 L268,228 L312,228 L312,250 C301,259 288,263 273,263 C230,263 212,236 212,196 C212,154 231,126 273,126 C296,126 311,135 322,148 L354,122 C335,100 307,88 272,88 Z"
+                      fill="#0b090a" stroke="#ff3b47" stroke-width="2"/>
+
+                <!-- O -->
+                <path d="M476,88 C410,88 376,133 376,195 C376,257 410,300 476,300 C542,300 576,257 576,195 C576,133 542,88 476,88 Z M476,126 C515,126 534,154 534,195 C534,236 515,263 476,263 C437,263 418,236 418,195 C418,154 437,126 476,126 Z"
+                      fill="#0b090a" stroke="#ff3b47" stroke-width="2"/>
+
+                <!-- D FRACTURADA: Parte izquierda, trozo superior roto, trozo inferior roto y esquirlas que salen disparadas -->
+                <g class="d-fractured-assembly">
+                  <!-- Parte izquierda / lomo de la D -->
+                  <path class="d-shard-left" d="M604,92 L646,92 L646,296 L604,296 Z"
+                        fill="#0b090a" stroke="#fde047" stroke-width="1.8"/>
+
+                  <!-- Fragmento superior roto de la curva de la D -->
+                  <path class="d-shard-top" d="M654,92 L692,92 C748,92 782,126 786,174 L742,182 C736,148 716,130 688,130 L654,130 Z"
+                        fill="#110709" stroke="#ff4d5a" stroke-width="2.2"/>
+
+                  <!-- Fragmento central/derecho astillado que sale proyectado -->
+                  <polygon class="d-shard-mid" points="748,186 812,172 798,212 746,204"
+                           fill="#ff1e2d" stroke="#ffffff" stroke-width="2"/>
+
+                  <!-- Fragmento inferior roto de la curva de la D -->
+                  <path class="d-shard-bottom" d="M744,212 L790,224 C780,268 746,296 692,296 L654,296 L654,258 L688,258 C718,258 737,240 744,212 Z"
+                        fill="#110709" stroke="#ff4d5a" stroke-width="2.2"/>
+
+                  <!-- Grietas brillantes de fractura -->
+                  <line x1="654" y1="130" x2="742" y2="182" stroke="#fde047" stroke-width="4"/>
+                  <line x1="654" y1="258" x2="744" y2="212" stroke="#fde047" stroke-width="4"/>
+                  <line x1="695" y1="196" x2="825" y2="145" stroke="#ffffff" stroke-width="3.5"/>
+                  <line x1="695" y1="196" x2="820" y2="255" stroke="#ffffff" stroke-width="3.5"/>
+                </g>
+              </g>
+
+              <!-- Rayos intensos de Haki del Conquistador atravesando y rompiendo la D -->
+              <g class="haki-slash-bolts" fill="none" stroke-linecap="round" filter="url(#hakiElectricGlow)">
+                <polyline points="85,18 365,122 525,86 695,196 895,92 1035,138" stroke="#09090b" stroke-width="9"/>
+                <polyline points="85,18 365,122 525,86 695,196 895,92 1035,138" stroke="#ff1e2d" stroke-width="4"/>
+                <polyline points="85,18 365,122 525,86 695,196 895,92 1035,138" stroke="#fde047" stroke-width="1.6"/>
+
+                <polyline points="130,388 395,254 555,292 695,196 875,305 1025,260" stroke="#09090b" stroke-width="8.5"/>
+                <polyline points="130,388 395,254 555,292 695,196 875,305 1025,260" stroke="#ff1e2d" stroke-width="3.8"/>
+                <polyline points="130,388 395,254 555,292 695,196 875,305 1025,260" stroke="#fde047" stroke-width="1.5"/>
+
+                <polyline points="695,196 655,26 735,10" stroke="#ff1e2d" stroke-width="4"/>
+                <polyline points="695,196 710,395 765,412" stroke="#ff1e2d" stroke-width="3.5"/>
+              </g>
+
+              <!-- Explosión central de impacto -->
+              <g class="impact-burst" transform="translate(695, 196)">
+                <polygon points="0,-72 18,-20 72,0 18,20 0,72 -18,20 -72,0 -18,-20" fill="#09090b" stroke="#fde047" stroke-width="2"/>
+                <polygon points="0,-46 11,-12 46,0 11,12 0,46 -11,12 -46,0 -11,-12" fill="#ff1e2d"/>
+                <circle r="14" fill="#ffffff"/>
+              </g>
+
+              <!-- Texto "VALLEY" en la parte inferior -->
+              <g class="valley-reveal" filter="url(#hakiElectricGlow)">
+                <text x="550" y="356" text-anchor="middle" font-size="66" font-weight="900" letter-spacing="12" fill="#ffffff" stroke="#09090b" stroke-width="2.5" font-family="Impact, 'Arial Black', sans-serif">
+                  VALLEY
+                </text>
+              </g>
+
+              <!-- Firma "ONE PIECE FILM" -->
+              <g transform="translate(550, 405)" text-anchor="middle">
+                <text x="0" y="0" font-size="22" font-weight="900" letter-spacing="6" fill="#fde047" font-family="Arial, sans-serif">
+                  ONE PIECE FILM
+                </text>
+              </g>
+            </svg>
+
+            <span class="badge-anim">NOTICIA #1 • GOD VALLEY</span>
+          </div>
+
+          <div class="news-body">
+            <div class="news-meta">
+              <span class="news-category">CINE • PRIMICIA MUNDIAL</span>
+              <time datetime="2026-12-09">9 de diciembre, 2026</time>
+            </div>
+            <h4>¡LOS ARCHIVOS PROHIBIDOS DE GOD VALLEY SALDRÁN A LA LUZ EL PRÓXIMO VERANO!</h4>
+            <p>
+              ¡Bomba informativa que hará temblar hasta a Mary Geoise! El gran cronista Eiichiro Oda ha confirmado que la reconstrucción histórica del incidente de God Valley (<em>One Piece Film: God Valley</em>) está en marcha a toda velocidad para estrenarse en el verano de 2027. El propio Oda reveló un primer vistazo del joven Gol D. Roger y advirtió que los equipos de producción trabajan contrarreloj para mostrar en pantalla grande el choque titánico entre Roger, Rocks D. Xebec y Monkey D. Garp, además de prometer una segunda crónica cinematográfica (<em>Film: Baad</em>) para 2029.
+            </p>
+            <div class="news-tags">
+              <span>#GodValley</span>
+              <span>#RocksDXebec</span>
+              <span>#Imu</span>
+              <span>#EiichiroOda</span>
+              <span>#2027</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div id="noResults" class="no-results hidden">
+        <p>No se encontraron noticias con esa palabra clave. Prueba con otro término.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA CON LAS 5 CUENTAS OFICIALES DE ONE PIECE -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand-row">
+        <strong>EL DIARIO DE MORGAN</strong>
+        <p>Edición Mundial • Sigue las cuentas oficiales de <em>One Piece</em>:</p>
+      </div>
+
+      <div class="official-socials-grid" aria-label="Cuentas oficiales de One Piece">
+        <a href="https://www.youtube.com/@OnePieceOfficialENG" target="_blank" rel="noopener noreferrer" class="social-badge-item">
+          <span class="social-icon yt-bg">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="#ffffff"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </span>
+          <span class="social-handle">@OnePieceOfficialENG</span>
+        </a>
+
+        <a href="https://x.com/Eiichiro_Staff" target="_blank" rel="noopener noreferrer" class="social-badge-item">
+          <span class="social-icon x-bg">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="#ffffff"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </span>
+          <span class="social-handle">@Eiichiro_Staff</span>
+        </a>
+
+        <a href="https://www.instagram.com/onepiece_staff/" target="_blank" rel="noopener noreferrer" class="social-badge-item">
+          <span class="social-icon ig-bg">
+            <svg viewBox="0 0 24 24" width="25" height="25" fill="#ffffff"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.9c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.2-2.2-.4a3.9 3.9 0 0 1-1.4-.9c-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1zm0-2.2C8.7 0 8.3 0 7 .1 5.7.1 4.8.3 4 .6c-.8.3-1.5.7-2.2 1.4C1.1 2.7.7 3.4.4 4.2c-.3.8-.5 1.7-.5 3C0 8.3 0 8.7 0 12s0 3.7.1 5c.1 1.3.3 2.2.6 3 .3.8.7 1.5 1.4 2.2.7.7 1.4 1.1 2.2 1.4.8.3 1.7.5 3 .6 1.3.1 1.7.1 5 .1s3.7 0 5-.1c1.3-.1 2.2-.3 3-.6.8-.3 1.5-.7 2.2-1.4.7-.7 1.1-1.4 1.4-2.2.3-.8.5-1.7.6-3 .1-1.3.1-1.7.1-5s0-3.7-.1-5c-.1-1.3-.3-2.2-.6-3-.3-.8-.7-1.5-1.4-2.2A5.9 5.9 0 0 0 20 .6c-.8-.3-1.7-.5-3-.6C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>
+          </span>
+          <span class="social-handle">@onepiece_staff</span>
+        </a>
+
+        <a href="https://page.line.me/onepiece_official" target="_blank" rel="noopener noreferrer" class="social-badge-item">
+          <span class="social-icon line-bg">
+            <span class="line-pill">LINE</span>
+          </span>
+          <span class="social-handle">@onepiece_official</span>
+        </a>
+
+        <a href="https://www.tiktok.com/@onepiece.staff.official" target="_blank" rel="noopener noreferrer" class="social-badge-item">
+          <span class="social-icon tt-bg">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="#ffffff"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          </span>
+          <span class="social-handle">@onepiece.staff.official</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
